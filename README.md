@@ -14,6 +14,8 @@
   </a>
 </p>
 
+> **Note:** "QR-based" in the title refers to ArUco markers, which are square visual markers, not QR codes. The performance figures below are approximate.
+
 ---
 
 ## 📋 Table of Contents
@@ -466,7 +468,7 @@ If you use this work in research, publications, or derivative projects, please c
 ```bibtex
 @misc{hussein2024robot,
   title={Real-Time Robot Navigation with QR-Based Localization and LIDAR Obstacle Mapping},
-  author={Hussein, Alaa and Lazkani, Baraa and Saad, Haidar and Yehia, Humam},
+  author={Hussein, Alaa and Lazkani, Baraa and Saad, Haidar and Yehi, Humam},
   year={2024},
   publisher={GitHub},
   howpublished={\url{https://github.com/BaraaLazkani/REAL-TIME-ROBOT-NAVIGATION-WITH-QR-BASED--LOCALIZATION-AND-LIDAR-OBSTACLE-MAPPING}},
@@ -475,7 +477,7 @@ If you use this work in research, publications, or derivative projects, please c
 ```
 
 **APA Format:**
-> Hussein, A., Lazkani, B., Saad, H., & Yehia, H. (2024). *Real-Time Robot Navigation with QR-Based Localization and LIDAR Obstacle Mapping*. GitHub repository. https://github.com/BaraaLazkani/REAL-TIME-ROBOT-NAVIGATION-WITH-QR-BASED--LOCALIZATION-AND-LIDAR-OBSTACLE-MAPPING
+> Hussein, A., Lazkani, B., Saad, H., & Yehi, H. (2024). *Real-Time Robot Navigation with QR-Based Localization and LIDAR Obstacle Mapping*. GitHub repository. https://github.com/BaraaLazkani/REAL-TIME-ROBOT-NAVIGATION-WITH-QR-BASED--LOCALIZATION-AND-LIDAR-OBSTACLE-MAPPING
 
 ---
 
